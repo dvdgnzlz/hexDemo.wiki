@@ -1,5 +1,3 @@
 Welcome to the hexDemo wiki!
 
-
-
      This is a test of code.
